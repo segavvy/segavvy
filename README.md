@@ -1,7 +1,7 @@
 # LAPRAS
 <!--START_SECTION:lapras-card-->
-<p ><a href="https://lapras.com/public/segavvy" target="_blank" rel="noopener noreferrer"><img alt="segavvyのLAPRASでのスコアは次の通りです: エンジニアリング: 4.03 / 5.0, ビジネス: 4.03 / 5.0, インフルエンス: 3.87 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=4.03&b=4.03&i=3.87&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=ja" width="400" ></a>  
-Last Updated on 12/24/2026, 4:02:56 AM</p>
+<p ><a href="https://lapras.com/public/segavvy" target="_blank" rel="noopener noreferrer"><img alt="segavvyのLAPRASでのスコアは次の通りです: エンジニアリング: 3.94 / 5.0, ビジネス: 4.03 / 5.0, インフルエンス: 3.87 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.94&b=4.03&i=3.87&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=ja" width="400" ></a>  
+Last Updated on 12/25/2026, 3:49:35 AM</p>
 <!--END_SECTION:lapras-card-->
 
 <!--
